@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>京剪·带货侠 — 京东商品AI视频生成与自动发布软件 | 京东短视频带货·批量生成·智能混剪·视频去重</title>
+<title>京剪・带货侠 — 京东商品AI视频生成与自动发布软件 | 京东短视频带货·批量生成·智能混剪·视频去重</title>
 <meta name="keywords" content="京东短视频带货,京东商品视频生成,AI视频生成软件,批量生成商品视频,京东自动发布,京东联盟选品,带货视频制作,短视频去重,智能混剪,AI口播文案,AI配音,京东达人,电商视频批量制作,无人值守全自动">
-<meta name="description" content="京剪·带货侠是一款面向京东内容创作者与带货达人的AI商品视频生成与自动发布软件：粘贴京东商品链接，自动完成佣金选品、素材采集、AI选图、AI口播文案、TTS配音、竖屏视频渲染与自动发布，全程无人值守，批量产出干净的原创带货视频。">
-<meta property="og:title" content="京剪·带货侠 — 京东商品 AI 视频生成与自动发布软件">
+<meta name="description" content="京剪・带货侠是一款面向京东内容创作者与带货达人的AI商品视频生成与自动发布软件：粘贴京东商品链接，自动完成佣金选品、素材采集、AI选图、AI口播文案、TTS配音、竖屏视频渲染与自动发布，全程无人值守，批量产出干净的原创带货视频。">
+<meta property="og:title" content="京剪・带货侠 — 京东商品 AI 视频生成与自动发布软件">
 <meta property="og:description" content="京东短视频带货自动化工具：AI选图 + AI口播 + TTS配音 + 智能混剪 + 自动发布，一条商品链接变成一条带货视频。">
 <meta property="og:type" content="website">
 <style>
@@ -67,6 +67,7 @@ footer .wx{color:#ffd28c;font-weight:600}
       <div class="card"><b>🗣️ AI 配音 · 智能字幕</b><p>通义千问 TTS 多音色，语音与画面节奏自动对齐，字幕逐句烧录。</p></div>
       <div class="card"><b>🎬 图视频智能混剪</b><p>主图视频自动抽取片段混剪，图片双层运镜仿真实拍摄感，2.5D 视差动效。</p></div>
       <div class="card"><b>🛡️ 判重拦截</b><p>同款语义去重 + 素材指纹比对，雷同商品自动跳过，从源头避免平台判重。</p></div>
+      <div class="card"><b>🎛️ 超级去重</b><p>达人/对标源视频高级二创：高码率两遍重编码，随机手机拍摄元数据与时长伪装，成片直接进发布管理并回填商品编号。</p></div>
       <div class="card"><b>🚀 全自动发布</b><p>标题话题自动填充发布到京东内容平台，批次进度可视化，失败可重试。</p></div>
     </div>
   </div>
@@ -87,11 +88,26 @@ footer .wx{color:#ffd28c;font-weight:600}
 
 <section>
   <div class="wrap">
+    <h2>超级去重 · 达人视频高级二创</h2>
+    <p style="color:#555;font-size:15px;margin-bottom:16px">针对达人带货视频、对标素材的高级去重模式：开启后，达人采集或单链接采集下载的源视频不再走常规混剪，直接进入超级去重链路，后台线程处理，不阻塞下载主流程。</p>
+    <div class="grid">
+      <div class="card"><b>📥 只处理源视频</b><p>不下载封面、不采集评论实拍素材、不解析商品详情图，图文作品自动跳过。</p></div>
+      <div class="card"><b>🎞️ 高码率重编码</b><p>视频与音频两遍重编码，不复用原片样本，成片画质不降；目标码率约 6Mbps，按成片时长反推。</p></div>
+      <div class="card"><b>📱 手机拍摄样式伪装</b><p>标题、手机品牌、拍摄注释、编码器、创建时间每次随机，封装品牌与编码器指纹同步替换，降低跨账号重复特征。</p></div>
+      <div class="card"><b>⏱️ 时长与元数据随机</b><p>容器声明时长按原片两倍左右、前后十秒随机浮动，保底不短于原片加五秒，每条成片元数据各不相同。</p></div>
+      <div class="card"><b>📤 自动进发布管理</b><p>成片自动接入发布队列，回填商品编号与商品标题，单条和批量发布直接带出。</p></div>
+      <div class="card"><b>⚖️ 使用边界</b><p>仅用于自拍、品牌授权或平台允许使用的素材做二创适配，不做恶意搬运，发布请遵守平台规则与版权。</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
     <h2>产品矩阵</h2>
     <p style="color:#555;font-size:15px">同一技术底座，按平台规则深度适配的产品线：</p>
     <div class="grid" style="margin-top:14px">
       <div class="card"><b>✂️ 灵剪·去重侠</b><p>抖音 / 快手 / 视频号去重混剪<br><a href="https://gitee.com/tiantian81166/lingjian-quchongxia">查看介绍 →</a></p></div>
-      <div class="card"><b>🏭 京剪·带货侠（本页）</b><p>京东短视频带货 · 商品视频自动生成发布</p></div>
+      <div class="card"><b>🏭 京剪・带货侠（本页）</b><p>京东短视频带货 · 商品视频自动生成发布</p></div>
       <div class="card"><b>🛒 多剪·带货侠</b><p>拼多多多多视频带货 · 多多进宝选品铺量<br><a href="pinduoduo/index.html">查看介绍 →</a></p></div>
       <div class="card"><b>📈 投剪·千川侠</b><p>巨量千川跑量素材 · AB 变体 · 防同质限流<br><a href="qianchuan/index.html">查看介绍 →</a></p></div>
     </div>
@@ -103,6 +119,8 @@ footer .wx{color:#ffd28c;font-weight:600}
     <h2>常见问题</h2>
     <b>生成的视频会被平台判重复吗？</b>
     <p>软件从同款去重、素材指纹比对、文案逐条生成三个层面做差异化，同一条商品的素材还可以反复生成不同风格的成片。</p>
+    <b>超级去重和常规三层去重有什么区别？</b>
+    <p>常规三层去重重组画面、字幕和声音，保留原声做混剪出片；超级去重针对达人源视频直接高码率重编码，并随机化手机拍摄样式元数据与时长伪装，成片不做画面重组，适合对标素材的高级二创。开关就在达人采集 / 单链接采集分组旁的「超级去重」。</p>
     <b>AI 选图会不会选到包装盒、参数表？</b>
     <p>不会。AI 逐张分类后程序端做白名单硬校验强制剔除，另有一层本地 OCR 识别兜底。</p>
     <b>一条视频需要人工干预吗？</b>
